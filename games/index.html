@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free games — Play in your browser | Prime Mover Industries</title>
+<meta name="description" content="Free games from Prime Mover Industries that play in your browser: Economic Bubble!, an idle game about a banker's pet piranha, and Shrinkflation!, a one-button satire about chip bags full of air.">
+<link rel="canonical" href="https://primemoverindustries.com/games/">
+<meta name="theme-color" content="#2e2b27">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Prime Mover Industries">
+<meta property="og:url" content="https://primemoverindustries.com/games/">
+<meta property="og:title" content="Free games from Prime Mover Industries">
+<meta property="og:description" content="Two small money satires you can play free in your browser: Economic Bubble! and Shrinkflation!">
+<meta property="og:image" content="https://primemoverindustries.com/media/games/shrinkflation-feature.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --edge: #100e0c; --case: #2e2b27; --case-lit: #383430;
+    --ink: #eee6d2; --ink-soft: #b9b1a0; --gold: #c9a869; --gold-hi: #f0dcae; --wax: #8e2b21; --wax-hi: #b8452f;
+    --serif: "Libre Caslon Text", Georgia, serif; --sans: Inter, system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--edge); }
+  body { margin: 0; color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6;
+    background: radial-gradient(ellipse at top, var(--case-lit) 0%, var(--case) 40%, var(--edge) 100%) fixed; }
+  a { color: var(--gold-hi); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  header.studio { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 0;
+    border-bottom: 1px solid #ffffff14; font-family: var(--mono); font-size: 13px; letter-spacing: .18em; text-transform: uppercase; }
+  header.studio a { color: var(--gold); text-decoration: none; }
+  header.studio nav { display: flex; gap: 22px; flex-wrap: wrap; justify-content: flex-end; }
+  header.studio a[aria-current] { color: var(--gold-hi); }
+  .kicker { font-family: var(--mono); font-size: 13px; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); }
+
+  .plate { padding: 72px 0 8px; text-align: center; }
+  .plate h1 { font-family: var(--serif); color: var(--gold-hi); font-weight: 700; font-size: clamp(38px, 6vw, 64px); line-height: 1.05; margin: 12px 0 0; }
+  .plate .rule { width: 120px; height: 1px; background: var(--gold); margin: 26px auto; opacity: .7; }
+  .plate .lede { font-family: var(--serif); font-size: clamp(18px, 2.2vw, 21px); max-width: 640px; margin: 0 auto; text-wrap: balance; }
+
+  .game { display: grid; grid-template-columns: 1.1fr 1fr; margin: 48px 0 0; background: var(--edge);
+    border: 1px solid var(--gold); border-radius: 4px; overflow: hidden; box-shadow: 0 24px 60px #000a; }
+  .game .art { display: block; background: #0b0a09; }
+  .game .art img { display: block; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
+  .game .about { padding: 28px 30px; display: flex; flex-direction: column; justify-content: center; gap: 12px; min-width: 0; }
+  .game h2 { font-family: var(--serif); color: var(--gold-hi); font-size: 32px; line-height: 1.1; margin: 0; }
+  .game .tagline { font-family: var(--serif); font-size: 19px; margin: 0; }
+  .game p { margin: 0; }
+  .game .status { font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); }
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; padding-top: 8px; }
+  .button { display: inline-block; padding: 11px 22px; border-radius: 3px; text-decoration: none; font-family: var(--serif); font-size: 17px; border: 1px solid var(--gold); }
+  .button.primary { background: var(--wax); border-color: var(--wax-hi); color: var(--ink); }
+  .button.primary:hover, .button.primary:focus-visible { background: var(--wax-hi); }
+  .button.secondary { color: var(--gold-hi); }
+  .button.secondary:hover, .button.secondary:focus-visible { background: #c9a86618; }
+  .note { max-width: 680px; margin: 64px auto 0; text-align: center; color: var(--ink-soft); font-size: 15px; }
+
+  footer { margin-top: 88px; padding: 28px 0 44px; border-top: 1px solid #ffffff14; color: var(--ink-soft); font-size: 14px; text-align: center; }
+  footer nav { margin: 0 0 10px; font-family: var(--mono); font-size: 12px; letter-spacing: .18em; text-transform: uppercase; }
+  footer nav a { color: var(--gold); text-decoration: none; margin: 0 10px; }
+
+  @media (max-width: 820px) { .game { grid-template-columns: 1fr; } .game .about { padding: 22px 20px; } .game h2 { font-size: 28px; } }
+  @media (max-width: 700px) { header.studio { font-size: 11px; letter-spacing: .12em; } header.studio nav { gap: 14px; } .plate { padding-top: 48px; } }
+  @media (max-width: 420px) { header.studio .home { display: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="studio">
+    <a class="home" href="/">Prime Mover Industries</a>
+    <nav aria-label="Site">
+      <a href="/titans-of-progress/">Titans of Progress</a>
+      <a href="/games/" aria-current="page">Free games</a>
+      <a href="/press/">Press</a>
+      <a href="/support/">Support</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+  <section class="plate">
+    <div class="kicker">Free games</div>
+    <h1>Play in your browser</h1>
+    <div class="rule"></div>
+    <p class="lede">Two small satires about money. They are free and need no download or account. Your progress is saved in this browser.</p>
+  </section>
+
+  <article class="game">
+    <a class="art" href="/games/economic-bubble/"><img src="/media/games/economic-bubble-feature.jpg" alt="Economic Bubble!: goldfish, tetras and a puffer fish swim over a castle in a pixel-art aquarium." width="1024" height="500"></a>
+    <div class="about">
+      <div class="kicker">An idle game about a fish bubble</div>
+      <h2>Economic Bubble!</h2>
+      <p class="tagline">Eat a billion dollars of fish and Mr. McGill sets you free.</p>
+      <p>You are a banker’s pet piranha. Feed the fish so they breed, then hunt them for cash. Buy upgrades, start a New Tank for pearls, and break out into the Open Ocean.</p>
+      <p class="status">Free · In your browser · Mouse and keyboard</p>
+      <div class="actions">
+        <a class="button primary" href="/games/economic-bubble/play/">Play now</a>
+        <a class="button secondary" href="/games/economic-bubble/">About the game</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="game">
+    <a class="art" href="/games/shrinkflation/"><img src="/media/games/shrinkflation-feature.jpg" alt="Shrinkflation!: a giant red chip bag on a shop shelf with a tag reading Same price! $4.99, net wt 200g." width="1024" height="500" loading="lazy"></a>
+    <div class="about">
+      <div class="kicker">A one-button corporate satire</div>
+      <h2>Shrinkflation!</h2>
+      <p class="tagline">Less chips. More air. Same price.</p>
+      <p>Hold to pump air into the chip bag and let go to seal it. Pump too far and it pops. Shrink the chips, keep the public from boycotting, and sell a billion dollars of air.</p>
+      <p class="status">Free · In your browser · One button</p>
+      <div class="actions">
+        <a class="button primary" href="/games/shrinkflation/play/">Play now</a>
+        <a class="button secondary" href="/games/shrinkflation/">About the game</a>
+      </div>
+    </div>
+  </article>
+
+  <p class="note">Each game is about 66 MB and takes a moment to load the first time. They are made for a computer with a mouse or keyboard. Found a problem? See <a href="/support/">support</a>.</p>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer"><a href="/">Home</a><a href="/titans-of-progress/">Titans of Progress</a><a href="/press/">Press kit</a><a href="/support/">Support</a><a href="/contact/">Contact</a></nav>
+    © 2026 Prime Mover Industries
+  </footer>
+</div>
+</body>
+</html>

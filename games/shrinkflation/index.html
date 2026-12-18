@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shrinkflation! — Free one-button game in your browser | Prime Mover Industries</title>
+<meta name="description" content="Shrinkflation! is a free one-button game you play in your browser. Less chips, more air, same price: pump air into the chip bag, seal it before it pops, and sell a billion dollars of air.">
+<link rel="canonical" href="https://primemoverindustries.com/games/shrinkflation/">
+<meta name="theme-color" content="#2e2b27">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Prime Mover Industries">
+<meta property="og:url" content="https://primemoverindustries.com/games/shrinkflation/">
+<meta property="og:title" content="Shrinkflation!">
+<meta property="og:description" content="Less chips. More air. Same price. A free one-button game in your browser.">
+<meta property="og:image" content="https://primemoverindustries.com/media/games/shrinkflation-feature.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Shrinkflation!",
+  "url": "https://primemoverindustries.com/games/shrinkflation/",
+  "description": "A one-button corporate satire. Pump air into the chip bag, seal it before it pops, shrink the chips and sell a billion dollars of air.",
+  "genre": ["Idle", "Incremental", "Clicker", "Satire"],
+  "gamePlatform": "Web browser",
+  "applicationCategory": "Game",
+  "playMode": "SinglePlayer",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "image": "https://primemoverindustries.com/media/games/shrinkflation-feature.jpg",
+  "author": { "@type": "Organization", "@id": "https://primemoverindustries.com/#studio", "name": "Prime Mover Industries" }
+}
+</script>
+<style>
+  :root {
+    --edge: #100e0c; --case: #2e2b27; --case-lit: #383430;
+    --ink: #eee6d2; --ink-soft: #b9b1a0; --gold: #c9a869; --gold-hi: #f0dcae; --wax: #8e2b21; --wax-hi: #b8452f;
+    --serif: "Libre Caslon Text", Georgia, serif; --sans: Inter, system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--edge); }
+  body { margin: 0; color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6;
+    background: radial-gradient(ellipse at top, var(--case-lit) 0%, var(--case) 40%, var(--edge) 100%) fixed; }
+  a { color: var(--gold-hi); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  header.studio { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 0;
+    border-bottom: 1px solid #ffffff14; font-family: var(--mono); font-size: 13px; letter-spacing: .18em; text-transform: uppercase; }
+  header.studio a { color: var(--gold); text-decoration: none; }
+  header.studio nav { display: flex; gap: 22px; flex-wrap: wrap; justify-content: flex-end; }
+  .kicker { font-family: var(--mono); font-size: 13px; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); }
+
+  .hero { text-align: center; padding: 56px 0 8px; }
+  h1 { font-family: var(--serif); font-weight: 700; color: var(--gold-hi); margin: 10px 0 6px; font-size: clamp(40px, 7vw, 72px); line-height: 1.05; }
+  .rule { width: min(320px, 60%); height: 1px; margin: 18px auto; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+  .tagline { font-family: var(--serif); font-size: clamp(18px, 2.4vw, 22px); margin: 0; }
+  .shot { margin: 36px auto 0; border: 1px solid var(--gold); border-radius: 4px; padding: 6px; background: var(--edge); box-shadow: 0 24px 60px #000a; }
+  .shot img { display: block; width: 100%; height: auto; border-radius: 2px; image-rendering: pixelated; }
+  .cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin: 32px 0 8px; }
+  .button { display: inline-block; padding: 12px 26px; border-radius: 3px; text-decoration: none; font-family: var(--serif); font-size: 18px; border: 1px solid var(--gold); }
+  .button.primary { background: var(--wax); border-color: var(--wax-hi); color: var(--ink); }
+  .button.primary:hover, .button.primary:focus-visible { background: var(--wax-hi); }
+  .button.secondary { color: var(--gold-hi); }
+  .button.secondary:hover, .button.secondary:focus-visible { background: #c9a86618; }
+  .soon { font-family: var(--mono); font-size: 13px; color: var(--ink-soft); text-align: center; margin: 0; }
+
+  .pitch { max-width: 720px; margin: 64px auto; font-family: var(--serif); font-size: 20px; line-height: 1.65; text-align: center; }
+  .pitch p { margin: 0 0 1em; }
+  .text { max-width: 760px; margin: 72px auto 0; }
+  .text > h2 { font-family: var(--serif); color: var(--gold-hi); font-size: clamp(28px, 4vw, 36px); margin: 8px 0 20px; text-align: center; }
+  .text > .kicker { text-align: center; }
+  .text h3 { font-family: var(--serif); color: var(--gold-hi); font-size: 21px; margin: 26px 0 6px; }
+  .text p { margin: 0; }
+  .text ul { margin: 0; padding-left: 1.2em; }
+  .text li { margin: 0 0 .4em; }
+  kbd { font-family: var(--mono); font-size: 14px; border: 1px solid #c9a86966; border-radius: 3px; padding: 0 6px; color: var(--gold-hi); }
+
+  footer { margin-top: 88px; padding: 28px 0 44px; border-top: 1px solid #ffffff14; color: var(--ink-soft); font-size: 14px; text-align: center; }
+  footer nav { margin: 0 0 10px; font-family: var(--mono); font-size: 12px; letter-spacing: .18em; text-transform: uppercase; }
+  footer nav a { color: var(--gold); text-decoration: none; margin: 0 10px; }
+  @media (max-width: 700px) { header.studio { font-size: 11px; letter-spacing: .12em; } header.studio nav { gap: 14px; } .pitch { font-size: 18px; margin: 44px auto; } }
+  @media (max-width: 420px) { header.studio .home { display: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="studio">
+    <a class="home" href="/">Prime Mover Industries</a>
+    <nav aria-label="Site">
+      <a href="/games/">Free games</a>
+      <a href="/titans-of-progress/">Titans of Progress</a>
+      <a href="/support/">Support</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+  <section class="hero">
+    <div class="kicker">A free one-button game in your browser</div>
+    <h1>Shrinkflation!</h1>
+    <div class="rule"></div>
+    <p class="tagline">Less chips. More air. Same price.</p>
+    <figure class="shot"><img src="/media/games/shrinkflation-factory.jpg" alt="The Krunchy Co. factory floor: a chip bag swells under the air nozzle while its price tag reads $1.04, net wt 150g, beside the upgrade panel." width="1280" height="720"></figure>
+    <div class="cta">
+      <a class="button primary" href="/games/shrinkflation/play/">Play now, free</a>
+      <a class="button secondary" href="/games/">More free games</a>
+    </div>
+    <p class="soon">Plays in your browser · No download or account · Saves as you play</p>
+  </section>
+
+  <section class="pitch">
+    <p>You run Krunchy Co., a snack company with one brilliant idea: put less in the bag and charge the same.</p>
+    <p>Hold to pump air into the bag. Let go to seal it. Pump too far and it pops. Every bag you seal earns money, and every bag makes the public a little angrier. Spend the money on machines, interns and dubious research, then Rebrand and do it all again with a fresh logo.</p>
+    <p>Later come new product lines, an IPO, a Senate hearing, and the rights to the air itself.</p>
+  </section>
+
+  <section class="text" aria-labelledby="how-title">
+    <div class="kicker">How to play</div>
+    <h2 id="how-title">Controls</h2>
+    <ul>
+      <li>Hold the mouse button on the factory, or hold <kbd>Space</kbd>, to pump air. Let go to seal the bag.</li>
+      <li>Seal just before the bag’s limit for a PERFECT SEAL and double money. Go past it and the bag pops.</li>
+      <li>Buy upgrades in the panel on the right. <kbd>T</kbd> opens the tech tree.</li>
+      <li>Watch the Outrage meter. When it fills, the public boycotts you and every bag pays a quarter.</li>
+      <li><kbd>Esc</kbd> opens the menu. You can change the keys in Settings.</li>
+    </ul>
+
+    <h3>Where is my progress saved?</h3>
+    <p>In this browser, on this computer. Clearing the browser’s site data deletes it.</p>
+
+    <h3>Does it work on a phone?</h3>
+    <p>It is made for a computer with a mouse or keyboard. It may run in a phone’s browser, but that is not tested yet.</p>
+
+    <h3>Something went wrong</h3>
+    <p>Tell us on the <a href="/support/">support page</a>. Say what browser you use and what happened.</p>
+  </section>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer"><a href="/">Home</a><a href="/games/">Free games</a><a href="/games/economic-bubble/">Economic Bubble!</a><a href="/support/">Support</a><a href="/contact/">Contact</a></nav>
+    © 2026 Prime Mover Industries
+  </footer>
+</div>
+</body>
+</html>

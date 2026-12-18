@@ -105,6 +105,16 @@
   .button.secondary { color: var(--gold-hi); }
   .button.secondary:hover, .button.secondary:focus-visible { background: #c9a86618; }
 
+  .free { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 32px 0 0; }
+  .free article { background: var(--edge); border: 1px solid #c9a86999; border-radius: 4px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 16px 40px #0008; }
+  .free img { display: block; width: 100%; height: auto; aspect-ratio: 1024 / 500; image-rendering: pixelated; }
+  .free .body { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .free h3 { font-family: var(--serif); color: var(--gold-hi); font-size: 26px; line-height: 1.1; margin: 0; }
+  .free p { margin: 0; }
+  .free .tagline { font-family: var(--serif); font-size: 17px; }
+  .free .actions { margin-top: auto; }
+  .games .more { text-align: center; margin: 22px 0 0; }
+
   .studio-note { max-width: 680px; margin: 88px auto 0; text-align: center; }
   .studio-note h2 { font-family: var(--serif); color: var(--gold-hi); font-size: 28px; margin: 8px 0 12px; }
   .studio-note p { margin: 0 0 1em; }
@@ -117,6 +127,7 @@
     .titans { padding: 16px; gap: 12px; }
     .game .about { padding: 22px 20px 22px; }
     .game h3 { font-size: 28px; }
+    .free { grid-template-columns: 1fr; }
   }
   @media (max-width: 700px) { header.studio { font-size: 11px; letter-spacing: .12em; } header.studio nav { gap: 14px; } .plate { padding-top: 56px; } }
   @media (max-width: 420px) { header.studio .home { display: none; } }
@@ -128,6 +139,7 @@
     <a class="home" href="/">Prime Mover Industries</a>
     <nav aria-label="Site">
       <a href="/titans-of-progress/">Titans of Progress</a>
+      <a href="/games/">Free games</a>
       <a href="/press/">Press</a>
       <a href="/support/">Support</a>
       <a href="/contact/">Contact</a>
@@ -168,6 +180,38 @@
     </article>
   </section>
 
+  <section class="games" id="free-games" aria-labelledby="free-title">
+    <div class="kicker">Free games</div>
+    <h2 id="free-title">Play now in your browser</h2>
+    <div class="free">
+      <article>
+        <a href="/games/economic-bubble/"><img src="/media/games/economic-bubble-feature.jpg" alt="Economic Bubble!: goldfish, tetras and a puffer fish swim over a castle in a pixel-art aquarium." width="1024" height="500" loading="lazy"></a>
+        <div class="body">
+          <h3>Economic Bubble!</h3>
+          <p class="tagline">Eat a billion dollars of fish and Mr. McGill sets you free.</p>
+          <p>An idle game about a banker’s pet piranha.</p>
+          <div class="actions">
+            <a class="button primary" href="/games/economic-bubble/play/">Play free</a>
+            <a class="button secondary" href="/games/economic-bubble/">About</a>
+          </div>
+        </div>
+      </article>
+      <article>
+        <a href="/games/shrinkflation/"><img src="/media/games/shrinkflation-feature.jpg" alt="Shrinkflation!: a giant red chip bag on a shop shelf with a tag reading Same price! $4.99." width="1024" height="500" loading="lazy"></a>
+        <div class="body">
+          <h3>Shrinkflation!</h3>
+          <p class="tagline">Less chips. More air. Same price.</p>
+          <p>A one-button satire: pump the bag, don’t pop it.</p>
+          <div class="actions">
+            <a class="button primary" href="/games/shrinkflation/play/">Play free</a>
+            <a class="button secondary" href="/games/shrinkflation/">About</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="more"><a href="/games/">All free games</a></p>
+  </section>
+
   <section class="studio-note" aria-labelledby="studio-title">
     <div class="kicker">The studio</div>
     <h2 id="studio-title">One person, every message read</h2>
@@ -177,7 +221,7 @@
   </main>
 
   <footer>
-    <nav aria-label="Footer"><a href="/titans-of-progress/">Titans of Progress</a><a href="/press/">Press kit</a><a href="/support/">Support</a><a href="/contact/">Contact</a><a href="https://calc.primemoverindustries.com/">AU calculators</a><a href="https://muster.primemoverindustries.com/">Muster puzzle</a><a href="https://games.primemoverindustries.com/">Game tools</a></nav>
+    <nav aria-label="Footer"><a href="/titans-of-progress/">Titans of Progress</a><a href="/games/">Free games</a><a href="/press/">Press kit</a><a href="/support/">Support</a><a href="/contact/">Contact</a><a href="https://calc.primemoverindustries.com/">AU calculators</a><a href="https://muster.primemoverindustries.com/">Muster puzzle</a><a href="https://games.primemoverindustries.com/">Game tools</a></nav>
     © 2026 Prime Mover Industries · <a href="https://titansofprogress.com/">titansofprogress.com</a>
   </footer>
 </div>
